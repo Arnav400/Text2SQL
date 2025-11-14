@@ -64,7 +64,7 @@ To get started with the Text to SQL Chatbot, follow these steps:
    ```
 3. Run all cells in the notebook
 4. Enter your natural language questions when prompted
-5. The system will convert your question to SQL, execute it, and return the results
+5. The system will convert your question to SQL query .
 
 Example questions:
 - "What is the total 'Line Total' for Geiss Company?"
@@ -78,8 +78,7 @@ The architecture of the Text to SQL Chatbot consists of the following components
 - **Database**: MySQL database where the data is stored in structured tables
 - **LangChain Framework**: Orchestrates the workflow between components
 - **Google Gemini AI**: Processes natural language and generates SQL queries
-- **SQL Execution Engine**: Runs the generated queries against the database
-- **Result Formatter**: Returns the query results in a readable format
+
 
 
 ## 📊 Evaluation

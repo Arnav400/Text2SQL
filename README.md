@@ -13,7 +13,7 @@ Welcome to the **Text to SQL Chatbot** project! This project bridges the gap bet
 - [📄 License](#license)
 
 ## 📖 Project Overview
-In many companies, team members need access to data stored in SQL databases but lack the technical skills to write SQL queries. This chatbot allows users to ask questions in natural language, converts those questions into SQL queries, and retrieves results from the database.
+In many companies, team members need access to data stored in SQL databases but lack the technical skills to write SQL queries. This chatbot allows users to ask questions in natural language, converts those questions into SQL queries, and help them retrieves results from the database.
 
 The project uses Google's Gemini AI model to interpret natural language questions and generate appropriate SQL queries for a MySQL database containing sales, customer, and product data.
 
